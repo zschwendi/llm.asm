@@ -204,4 +204,8 @@ See each project's README for full tables, memory layouts, and reproduction step
 
 ## License
 
+Zach Schwendiman's new original contributions in this repository use the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC). Upstream material keeps its existing terms.
+
+**Upstream license**
+
 MIT License. See [LICENSE](LICENSE).
